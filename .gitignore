@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Data (excluded from repo)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+
+# Editors
+.vscode/
+.idea/
+*.swp
